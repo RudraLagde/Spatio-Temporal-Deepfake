@@ -1,0 +1,7 @@
+Flask==3.0.3
+torch==2.5.1
+torchvision==0.20.1
+opencv-python==4.10.0.84
+facenet-pytorch==2.5.3
+numpy==1.26.4
+Werkzeug==3.0.6

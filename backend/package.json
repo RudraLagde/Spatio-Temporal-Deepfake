@@ -1,0 +1,13 @@
+{
+  "name": "deepfake-detection-backend",
+  "version": "1.0.0",
+  "description": "Backend API for deepfake detection",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "dev": "python app.py"
+  },
+  "keywords": ["deepfake", "detection", "python", "flask"],
+  "author": "Final Year Project",
+  "license": "MIT"
+}
